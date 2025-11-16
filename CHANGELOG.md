@@ -1,3 +1,8 @@
-## 0.0.1
+## 1.0.0
 
-* TODO: Describe initial release.
+- Initial realease.
+- Added core components:
+  - Widget Builders: `FlowUiStateBuilder`, `FlowBuilder`.
+  - Custom extension to create a new `BehaviorSubject` stream object.
+  - `UiState` and `ViewModel` classes.
+- Added `README.md` documentation;

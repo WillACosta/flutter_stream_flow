@@ -1,7 +1,7 @@
 name: flutter_stream_flow
 description: "A simple and lightweight state management utils for Flutter that embraces the power of native Dart Streams and RxDart."
 license: MIT
-version: 0.0.1
+version: 1.0.0
 
 repository: https://github.com/WillACosta/flutter_stream_flow
 issue_tracker: https://github.com/WillACosta/flutter_stream_flow/issues
