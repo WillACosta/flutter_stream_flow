@@ -1,5 +1,5 @@
 name: flutter_stream_flow
-description: 'A simple and lightweight wrapper for managing and reacting to flutter streams.'
+description: "A simple and lightweight state management utils for Flutter that embraces the power of native Dart Streams and RxDart."
 license: MIT
 version: 0.0.1
 
